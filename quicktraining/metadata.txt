@@ -1,9 +1,9 @@
 [general]
-name=Quick Layers
-about=Hide/unhide map layers using keyboard shortcuts
+name=Quick Training
+about=Facilitate the review of image segmentation training data
 category=None
 hasProcessingProvider=no
-description=Hide/unhide map layers using keyboard shortcuts
+description=A QGIS plugin that integrates with ThRasE to facilitate the review of segmentation training data
 icon=resources/images/high_voltage.png
 tags=layers
 
